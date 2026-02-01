@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Activities</title>
+    <link rel="stylesheet" href="ToDoList.css">
+    <script src="ToDoList.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="UserNameTheme">
+        <h2 id="name">Welcome <span id="userName"></span></h2>
+        <div class="bck">
+             <div class="light"></div>
+             <div class="dark"></div>
+        </div>
+    </div>
+    
+    <header class="header">
+        <h1>Daily Activities</h1>
+        <p id="date"></p>
+    </header>
+    <main class="setActivities">
+        <div class="inputContainer">
+            <!--Enter Time -->
+            <label for="timeInput" id="timeLabel">Time:</label>
+            <input type="time" id="timeInput">
+            <!--Enter Activity -->
+            <input type="text" id="activityInput" placeholder="Enter your activity here...">
+            <button id="addActivity"><i class="fa-solid fa-plus"></i></button>
+        </div>
+        <div class="getActivity">
+            <h2>List Of Activities</h2>
+            <ul class="activities">
+                <!-- Activities will be dynamically added here -->
+            </ul>
+        </div>
+    </main>
+</body>
+</html>

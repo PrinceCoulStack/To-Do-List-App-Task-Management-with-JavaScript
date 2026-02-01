@@ -1,0 +1,42 @@
+START
+  |
+  v
+LOAD PAGE
+  |
+  +-- Get saved tasks from localStorage
+  |       |
+  |       v
+  |   activityList = array
+  |
+  +-- Display tasks in <ul>
+  |
+  +-- Load saved theme (dark/light)
+  |
+  v
+WAIT FOR USER ACTION
+  |
+  +-- [Add Task Button Clicked?] -- Yes --> 
+  |      - Read inputs
+  |      - Create task {time, text}
+  |      - Push into activityList[]
+  |      - Save to localStorage
+  |      - Refresh display
+  |
+  +-- [Delete Button Clicked?] -- Yes --> 
+  |      - Find index via dataset.index
+  |      - Remove from activityList[]
+  |      - Save to localStorage
+  |      - Refresh display
+  |
+  +-- [Edit Button Clicked?] -- Yes -->
+  |      - Prompt for new values
+  |      - Update activityList[index]
+  |      - Save to localStorage
+  |      - Refresh display
+  |
+  +-- [Theme Button Clicked?] -- Yes -->
+  |      - Toggle body class
+  |      - Save theme to localStorage
+  |
+  v
+LOOP BACK → Wait for next action
